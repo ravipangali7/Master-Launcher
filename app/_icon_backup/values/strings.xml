@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="secret_accessibility_description">Allows Master Launcher to open admin settings with Volume Down x5 while any app is open.</string>
+</resources>
